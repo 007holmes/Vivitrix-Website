@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- EDIT: title and description appear in Google results -->
+  <title>Paid advertising | Vivitrix</title>
+  <meta name="description" content="Intent-led campaigns designed to turn attention into qualified opportunities.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232b3cff'/%3E%3Ctext x='16' y='23' font-size='20' font-weight='800' text-anchor='middle' fill='white'%3EV%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="index.html" aria-label="Vivitrix home">Vivitrix</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">Menu</button>
+    <nav class="nav" id="nav">
+      <a href="index.html#services">Services</a>
+      <a href="index.html#method">Method</a>
+      <a href="index.html#faq">FAQ</a>
+      <a class="btn btn-pop" href="#contact">Get a free audit</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- PAGE INTRO: headline + one-sentence summary -->
+    <section class="hero page-hero">
+      <a class="back link-light" href="index.html#services">All services</a>
+      <h1>Paid advertising</h1>
+      <p class="lead">Intent-led campaigns designed to turn attention into qualified opportunities.</p>
+    </section>
+
+    <!-- WHAT'S INCLUDED: DRAFT copy. Replace with what you actually deliver.
+         To add an item, copy one <li> block. -->
+    <section class="included pad">
+      <h2>What's included</h2>
+      <ul>
+        <li>Search ad campaigns<span>Ads shown to people already looking for what you offer.</span></li>
+        <li>Matching landing pages<span>Each ad leads to a page that continues the same message.</span></li>
+        <li>Budget tracking<span>You always see what is spent and what it brought in.</span></li>
+        <li>Ongoing testing<span>Ads and audiences adjusted as results come in.</span></li>
+      </ul>
+    </section>
+
+    <!-- CONTACT FORM: same form as the homepage, sends to the address set in script.js -->
+    <section class="contact pad" id="contact">
+      <div class="contact-copy">
+        <h2>Request your free visibility audit</h2>
+        <p>Tell us a little about your business. We will reply by email.</p>
+      </div>
+      <form id="auditForm" class="audit-form" novalidate>
+        <label>Your name<input name="name" required autocomplete="name"></label>
+        <label>Business name<input name="business" required autocomplete="organization"></label>
+        <label>Website or Google profile<input name="website" placeholder="https://"></label>
+        <label>Email address<input name="email" type="email" required autocomplete="email"></label>
+        <input class="hp" name="company_site" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button class="btn btn-dark" type="submit">Send my request</button>
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="wordmark" href="index.html">Vivitrix</a>
+    <p>Digital growth, thoughtfully engineered.</p>
+    <span>&copy; <span id="year"></span> Vivitrix</span>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

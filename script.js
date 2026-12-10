@@ -42,7 +42,9 @@ nav.querySelectorAll("a").forEach(a => a.addEventListener("click", () => {
 
 /* ---------- Hero typing effect ---------- */
 const typed = document.querySelector("#typed");
-if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+if (!typed) {
+  // Service pages have no search box, so nothing to type
+} else if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
   typed.textContent = CONFIG.searchPhrases[0];   // no animation for people who prefer less motion
 } else {
   let phrase = 0, char = 0, deleting = false;
